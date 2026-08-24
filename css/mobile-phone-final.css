@@ -1,0 +1,365 @@
+/* ============================================================
+   MAITRA MOBILE PHONE FINAL — HERO COMPOSITION
+   Mobile-only. Desktop / computer presentation is untouched.
+   ============================================================ */
+
+@media (max-width: 700px) {
+  /* Keep the phone version deliberate rather than compressed desktop. */
+  .hero {
+    height: 100dvh !important;
+    min-height: 100dvh !important;
+    max-height: 100dvh !important;
+  }
+
+  .hero-content {
+    width: calc(100% - (2 * var(--mobile-pad-final))) !important;
+    max-width: 430px !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    display: grid !important;
+    grid-template-rows: 154px minmax(0, 1fr) !important;
+    align-content: stretch !important;
+    box-sizing: border-box !important;
+    padding: calc(var(--mobile-safe-top-final) + 4px) 0 calc(76px + var(--mobile-safe-bottom-final)) !important;
+  }
+
+  /* ---------------- Header / brand ---------------- */
+  .hero-brand-row {
+    position: relative !important;
+    width: 100% !important;
+    height: 154px !important;
+    min-height: 154px !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+
+  .hero-brand {
+    top: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: clamp(100px, 25vw, 116px) !important;
+    min-width: 0 !important;
+  }
+
+  .hero-eyebrow {
+    position: absolute !important;
+    top: 108px !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    width: 100% !important;
+    max-width: 32ch !important;
+    margin: 0 !important;
+    text-align: center !important;
+    font-size: clamp(.40rem, 1.65vw, .50rem) !important;
+    line-height: 1.45 !important;
+    letter-spacing: .15em !important;
+  }
+
+  /* The eyebrow already communicates this; avoid repeating it above the title. */
+  .hero-kicker {
+    display: none !important;
+  }
+
+  /* ---------------- Hero copy ---------------- */
+  .hero-copy {
+    width: 100% !important;
+    max-width: 100% !important;
+    align-self: center !important;
+    justify-self: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
+  }
+
+  .hero-title {
+    width: min(100%, 13.5ch) !important;
+    max-width: 13.5ch !important;
+    margin: 0 auto 16px !important;
+    font-size: clamp(2.15rem, 10.5vw, 3.20rem) !important;
+    line-height: .93 !important;
+    letter-spacing: -.055em !important;
+    text-align: center !important;
+    text-wrap: balance !important;
+  }
+
+  /* Let the browser create the stronger three-line hierarchy:
+     ENGINEERING / THE ENERGY OF / TOMORROW. */
+  .hero-title .mobile-break {
+    display: none !important;
+  }
+
+  .hero-support {
+    width: min(100%, 34ch) !important;
+    max-width: 34ch !important;
+    margin: 0 auto !important;
+    font-size: clamp(.80rem, 2.45vw, .94rem) !important;
+    line-height: 1.48 !important;
+    text-align: center !important;
+    text-wrap: pretty !important;
+  }
+
+  /* New mobile-only CTA. The desktop CTA remains unchanged. */
+  .mobile-project-assist {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    min-height: 48px !important;
+    margin: 20px auto 0 !important;
+    padding: 8px 18px 8px 9px !important;
+    border: 1px solid rgba(255, 189, 0, .36) !important;
+    border-radius: 3px !important;
+    background: rgba(248, 251, 253, .96) !important;
+    color: #0b2a43 !important;
+    box-shadow: 0 12px 30px rgba(0,0,0,.18) !important;
+    font: 800 .66rem/1 var(--font-mono) !important;
+    letter-spacing: .12em !important;
+    text-transform: uppercase !important;
+  }
+
+  .mobile-project-assist-icon {
+    width: 31px !important;
+    height: 31px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex: 0 0 31px !important;
+    background: #ffbd00 !important;
+    color: #0b2a43 !important;
+    font: 800 1.1rem/1 Arial, sans-serif !important;
+  }
+
+  .mobile-project-assist:active {
+    transform: translateY(1px) !important;
+  }
+
+  /* Existing floating duplicate is hidden only on phones. */
+  .project-assist-float {
+    display: none !important;
+  }
+
+  .hero-actions {
+    display: none !important;
+  }
+
+  /* ---------------- Bottom navigation ---------------- */
+  .hero-command-dock {
+    display: block !important;
+    left: 50% !important;
+    bottom: calc(10px + var(--mobile-safe-bottom-final)) !important;
+    width: calc(100% - (2 * var(--mobile-pad-final))) !important;
+    max-width: 430px !important;
+    padding: 0 !important;
+    border: 1px solid rgba(16, 42, 67, .14) !important;
+    border-radius: 3px !important;
+    overflow: hidden !important;
+    background: rgba(248, 251, 253, .96) !important;
+    box-shadow: 0 14px 34px rgba(8, 29, 48, .22) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+  }
+
+  .hero-command-label {
+    display: none !important;
+  }
+
+  .hero-command-actions {
+    display: flex !important;
+    width: 100% !important;
+    min-height: 58px !important;
+    gap: 0 !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+    overscroll-behavior-x: contain !important;
+    scroll-snap-type: x proximity !important;
+    background: rgba(16, 42, 67, .10) !important;
+  }
+
+  .hero-command-actions::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .hero-command-item,
+  .hero-command-item:nth-child(4),
+  .hero-command-item:nth-child(5) {
+    display: flex !important;
+    flex: 0 0 116px !important;
+    width: 116px !important;
+    min-width: 116px !important;
+    min-height: 58px !important;
+    height: 58px !important;
+    padding: 8px 13px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    border-right: 1px solid rgba(16, 42, 67, .12) !important;
+    background: rgba(248, 251, 253, .98) !important;
+    color: #0b2a43 !important;
+    scroll-snap-align: start !important;
+  }
+
+  .hero-command-item:last-child {
+    border-right: 0 !important;
+  }
+
+  .hero-command-item span,
+  .hero-command-item em {
+    display: none !important;
+  }
+
+  .hero-command-item strong {
+    display: block !important;
+    font-size: .66rem !important;
+    line-height: 1.05 !important;
+    letter-spacing: .10em !important;
+    text-transform: uppercase !important;
+  }
+
+  .hero-command-item.is-primary {
+    background: #ffbd00 !important;
+    color: #0b2a43 !important;
+  }
+
+  .hero-command-item:active {
+    transform: none !important;
+  }
+}
+
+/* Narrow phones: keep the same structure, only tighten dimensions. */
+@media (max-width: 359px) {
+  .hero-content {
+    grid-template-rows: 140px minmax(0, 1fr) !important;
+    padding-top: calc(var(--mobile-safe-top-final) + 2px) !important;
+    padding-bottom: calc(72px + var(--mobile-safe-bottom-final)) !important;
+  }
+
+  .hero-brand-row {
+    height: 140px !important;
+    min-height: 140px !important;
+  }
+
+  .hero-brand {
+    width: 96px !important;
+  }
+
+  .hero-eyebrow {
+    top: 100px !important;
+    font-size: .38rem !important;
+  }
+
+  .hero-title {
+    max-width: 13.2ch !important;
+    font-size: 1.98rem !important;
+    margin-bottom: 13px !important;
+  }
+
+  .hero-support {
+    max-width: 30ch !important;
+    font-size: .74rem !important;
+  }
+
+  .mobile-project-assist {
+    margin-top: 15px !important;
+    min-height: 46px !important;
+  }
+
+  .hero-command-item,
+  .hero-command-item:nth-child(4),
+  .hero-command-item:nth-child(5) {
+    flex-basis: 108px !important;
+    width: 108px !important;
+    min-width: 108px !important;
+  }
+}
+
+/* Short phones: preserve hierarchy and prevent nav collision. */
+@media (max-width: 700px) and (max-height: 700px) {
+  .hero-content {
+    grid-template-rows: 126px minmax(0, 1fr) !important;
+    padding-bottom: calc(70px + var(--mobile-safe-bottom-final)) !important;
+  }
+
+  .hero-brand-row {
+    height: 126px !important;
+    min-height: 126px !important;
+  }
+
+  .hero-brand {
+    width: clamp(94px, 23vw, 108px) !important;
+  }
+
+  .hero-eyebrow {
+    top: 94px !important;
+  }
+
+  .hero-title {
+    font-size: clamp(1.92rem, 9.4vw, 2.55rem) !important;
+    margin-bottom: 10px !important;
+  }
+
+  .hero-support {
+    font-size: .74rem !important;
+    line-height: 1.40 !important;
+  }
+
+  .mobile-project-assist {
+    margin-top: 12px !important;
+    min-height: 44px !important;
+  }
+
+  .hero-command-item,
+  .hero-command-item:nth-child(4),
+  .hero-command-item:nth-child(5) {
+    min-height: 54px !important;
+    height: 54px !important;
+  }
+}
+
+/* ============================================================
+   MOBILE PROJECT ASSIST — INTEGRATED MAITRA CONTROL
+   Mobile-only. Desktop / computer presentation remains untouched.
+   ============================================================ */
+@media (max-width: 700px) {
+  .mobile-project-assist {
+    gap: 11px !important;
+    min-height: 46px !important;
+    margin-top: 12px !important;
+    padding: 7px 16px 7px 8px !important;
+    border: 1px solid rgba(255, 189, 0, .82) !important;
+    border-radius: 3px !important;
+    background: rgba(8, 35, 58, .94) !important;
+    color: #f8fbfd !important;
+    box-shadow: 0 10px 26px rgba(3, 18, 31, .34) !important;
+    backdrop-filter: blur(5px) !important;
+    -webkit-backdrop-filter: blur(5px) !important;
+    letter-spacing: .13em !important;
+    transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease !important;
+  }
+
+  .mobile-project-assist-icon {
+    width: 32px !important;
+    height: 32px !important;
+    flex: 0 0 32px !important;
+    background: #ffbd00 !important;
+    color: #08233a !important;
+    border-radius: 2px !important;
+    font-size: 1.08rem !important;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.08) !important;
+  }
+
+  .mobile-project-assist:active {
+    transform: translateY(1px) scale(.99) !important;
+    background: rgba(8, 35, 58, .98) !important;
+    box-shadow: 0 7px 18px rgba(3, 18, 31, .30) !important;
+  }
+
+  @media (min-width: 480px) {
+    .mobile-project-assist {
+      min-height: 48px !important;
+      padding-right: 18px !important;
+    }
+  }
+}
